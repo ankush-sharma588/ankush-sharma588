@@ -13,7 +13,7 @@
     <path d="m825 115-56 55 56 55M1010 115l56 55-56 55M942 95l-48 150"/>
   </g>
   <text x="86" y="147" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="750" letter-spacing="-1.5">Hi, I'm Ankush <tspan fill="#5eead4">✦</tspan></text>
-  <text x="90" y="197" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Full-stack developer · building useful things for the web</text>
+  <text x="90" y="197" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">MERN stack developer · building modern web applications</text>
   <rect x="90" y="235" width="190" height="4" rx="2" fill="url(#glow)"/>
-  <text x="90" y="278" fill="#a5f3fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16">React  /  Node.js  /  MongoDB</text>
+  <text x="90" y="278" fill="#a5f3fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16">MongoDB  /  Express  /  React  /  Node.js</text>
 </svg>
