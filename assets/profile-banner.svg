@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Ankush — Full-stack developer</title>
+  <desc id="desc">A dark blue and teal banner with abstract code brackets and a glowing grid.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#10172a"/><stop offset="1" stop-color="#123e50"/></linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#c7f9ee" stroke-opacity=".08"/></pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="32"/></filter>
+  </defs>
+  <rect width="1200" height="340" rx="28" fill="url(#bg)"/><rect width="1200" height="340" rx="28" fill="url(#grid)"/>
+  <circle cx="970" cy="60" r="140" fill="#5eead4" opacity=".16" filter="url(#blur)"/><circle cx="1080" cy="290" r="140" fill="#60a5fa" opacity=".18" filter="url(#blur)"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-weight="700" fill="none" stroke="url(#glow)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity=".85">
+    <path d="m825 115-56 55 56 55M1010 115l56 55-56 55M942 95l-48 150"/>
+  </g>
+  <text x="86" y="147" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="750" letter-spacing="-1.5">Hi, I'm Ankush <tspan fill="#5eead4">✦</tspan></text>
+  <text x="90" y="197" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">Full-stack developer · building useful things for the web</text>
+  <rect x="90" y="235" width="190" height="4" rx="2" fill="url(#glow)"/>
+  <text x="90" y="278" fill="#a5f3fc" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16">React  /  Node.js  /  MongoDB</text>
+</svg>
