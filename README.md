@@ -1,10 +1,9 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Ankush — Full-stack developer" width="100%" />
+  <img src="./assets/profile-banner.svg" alt="Ankush — MERN stack developer" width="100%" />
 
   <h1>Hey, I'm Ankush 👋</h1>
   <p><b>MERN stack developer</b> building modern, scalable, and user-friendly web applications.</p>
-
-  <p><b>MERN stack developer</b> · MongoDB · Express · React · Node.js</p>
+  <p>MongoDB · Express · React · Node.js</p>
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=900&color=5EEAD4&center=true&vCenter=true&width=435&lines=Building+for+the+web;MERN+stack+developer;Learning+by+shipping+projects" alt="Animated developer tagline" />
   <br />
   <a href="https://github.com/ankush-sharma588?tab=repositories"><img src="https://img.shields.io/badge/Explore-my%20projects-0f766e?style=for-the-badge&logo=github&logoColor=white" alt="Explore my projects" /></a>
@@ -29,14 +28,14 @@ I'm working on **PlaceHub**, a campus placement portal that helps students and p
     </td>
     <td width="50%" valign="top">
       <h3>💬 Talker</h3>
-      <p>A full-stack Talker app with a web front end, application, and backend.</p>
+      <p>A real-time chat app for the web and Android, with group conversations, calls, and screen sharing.</p>
       <p><a href="https://github.com/ankush-sharma588/Talker-app-Combined"><img src="https://img.shields.io/badge/Repository-View%20project-2563eb?style=flat-square&logo=github" alt="View Talker repository" /></a></p>
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
       <h3>🛍️ IRONSOLE STORE</h3>
-      <p>An online store project.</p>
+      <p>A storefront with API-backed inventory, checkout, email OTP, and Razorpay payments.</p>
       <p><a href="https://github.com/ankush-sharma588/IRONSOLE-STORE"><img src="https://img.shields.io/badge/Repository-View%20project-2563eb?style=flat-square&logo=github" alt="View IRONSOLE-STORE repository" /></a></p>
     </td>
   </tr>
